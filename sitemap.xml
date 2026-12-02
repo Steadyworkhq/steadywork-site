@@ -37,7 +37,7 @@
   </url>
   <url>
     <loc>https://steadyworkhq.com/guides/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -168,6 +168,21 @@
   <url>
     <loc>https://steadyworkhq.com/guides/how-to-ask-for-payment-politely.html</loc>
     <lastmod>2026-11-21</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://steadyworkhq.com/guides/hvac-warranty-credits-not-received.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://steadyworkhq.com/guides/check-hauling-invoices-against-load-tickets.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://steadyworkhq.com/guides/how-to-check-3pl-invoices.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
