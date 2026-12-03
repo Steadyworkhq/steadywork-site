@@ -105,11 +105,6 @@
   #for-team:checked~.plans-one{display:none}
   #for-team:checked~.plans-team{display:grid}
   .plans-team .team-note{grid-column:1/-1;margin-top:4px}
-  .plans-team details.ownkey{grid-column:1/-1;background:none;border:0;border-radius:0;padding:0;margin:0}
-  details.ownkey summary{display:inline-flex;justify-content:flex-start;font-size:.86rem;font-weight:500;color:var(--muted);text-decoration:underline;padding:2px 0}
-  details.ownkey summary:hover{color:var(--navy)}
-  details.ownkey .card{max-width:340px;margin-top:12px}
-  details.ownkey .card p{padding-bottom:0;font-size:inherit}
   .plan .price{font-size:2.3rem;font-weight:700;color:var(--navy);letter-spacing:-.035em;margin:6px 0 2px}
   .plan .found{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--orange-dark);margin-top:6px}
   .plan .price small{font-size:.86rem;font-weight:500;color:var(--muted);letter-spacing:0}
@@ -183,7 +178,7 @@
       <button class="pill primary" type="submit">Join the waitlist <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></button>
     </form>
     <p class="askmsg" id="askmsg" role="status" aria-live="polite" hidden></p>
-    <p class="micro">Coming soon. Leave your email and we'll write once, when it opens · Founding price from $39 a month · No contract</p>
+    <p class="micro">Coming soon. Leave your email and we'll write once, when it opens · Founding price from $49 a month · No contract</p>
 
     <div class="show" aria-label="An example of the dashboard">
       <div class="tiles">
@@ -275,31 +270,22 @@
       <input type="radio" name="plans-for" id="for-team" aria-label="Plans for a team">
       <div class="switch"><label for="for-one">For one person</label><label for="for-team">For a team</label></div>
       <div class="grid3 plans-one">
-        <div class="card plan"><h3>Lite</h3><div class="found">Founding price</div><div class="price">$39<small> a month</small></div><p>For when most of your automations run without AI.</p>
-          <ul><li>500 credits of AI use each month</li><li>Unlimited automations</li><li>Move up or down whenever you like</li></ul></div>
         <div class="card plan best"><h3>Solo</h3><div class="found">Founding price</div><div class="price">$49<small> a month</small></div><p>For one person.</p>
           <ul><li>The interview and your ranked list</li><li>2,500 credits of AI use each month</li><li>Unlimited automations</li><li>Ones that run without AI use no credits</li></ul></div>
-        <div class="card plan"><h3>Pro</h3><div class="found">Founding price</div><div class="price">$199<small> a month</small></div><p>For one person who uses a lot of AI.</p>
-          <ul><li>25,000 credits of AI use each month</li><li>Ten times as many as Solo</li><li>Unlimited automations</li><li>Everything in Solo</li></ul></div>
       </div>
       <div class="grid3 plans-team">
-        <div class="card plan"><h3>Team Lite</h3><div class="found">Founding price</div><div class="price">$119<small> a month</small></div><p>For up to 10 people whose automations mostly run without AI.</p>
-          <ul><li>2,000 credits shared each month</li><li>Unlimited automations</li><li>Move up or down whenever you like</li></ul></div>
-        <div class="card plan best"><h3>Team</h3><div class="found">Founding price</div><div class="price">$149<small> a month</small></div><p>For up to 10 people.</p>
+        <div class="card plan best"><h3>Team</h3><div class="found">Founding price</div><div class="price">$149<small> a month</small></div><p>For up to 3 people.</p>
           <ul><li>Everyone gets their own interview</li><li>One ranked list across the team</li><li>10,000 credits shared each month</li><li>Unlimited automations</li><li>Cover for each other when someone is away</li></ul></div>
-        <div class="card plan"><h3>Team Pro</h3><div class="found">Founding price</div><div class="price">$499<small> a month</small></div><p>For up to 10 people who use a lot of AI.</p>
-          <ul><li>65,000 credits shared each month</li><li>Six and a half times as many as Team</li><li>Unlimited automations</li><li>Everything in Team</li></ul></div>
+        <div class="card plan"><h3>Business</h3><div class="found">Founding price</div><div class="price">$300<small> a month</small></div><p>For up to 10 people.</p>
+          <ul><li>30,000 credits shared each month</li><li>Three times as many as Team</li><li>Unlimited automations</li><li>Everything in Team</li></ul></div>
+        <div class="card plan"><h3>Business Plus</h3><div class="found">Founding price</div><div class="price">$500<small> a month</small></div><p>For up to 25 people.</p>
+          <ul><li>65,000 credits shared each month</li><li>Room for a bigger team</li><li>Unlimited automations</li><li>Everything in Business</li></ul></div>
         <p class="fine team-note">Everyone keeps their own login and their own work. Already using Steadywork on your own? Join a team without losing anything, and leave, or split the team into separate accounts, whenever you like.</p>
-        <details class="ownkey">
-          <summary>Have your own Anthropic key? See the team price for that</summary>
-          <div class="card plan"><h3>Team, own AI key</h3><div class="found">Founding price</div><div class="price">$109<small> a month</small></div><p>For a team, if you already have an Anthropic developer account.</p>
-          <ul><li>AI use is billed to the owner directly by Anthropic</li><li>No credits to track</li><li>Everything else the same</li></ul></div>
-        </details>
       </div>
     </div>
     <p class="fine"><strong>Approval first, on every plan.</strong> Nothing is sent or changed until you approve it. <strong>Nothing extra when credits run out.</strong> AI-written automations pause until the month renews or you add credits; automatic top-ups happen only if you switch them on and set your own monthly limit. <strong>No yearly lock-in.</strong> Plans are monthly. Cancel any time on the plan page, and the plan runs to the end of the month you paid for.</p>
-    <p class="fine"><strong>Your own AI key.</strong> Already have an Anthropic developer account? Choose any plan and add your key in the app: your AI use is then billed to you by Anthropic and uses no credits. Teams can also choose a team plan for their own key: see the link under the team plans.</p>
-    <p class="fine"><strong>How credits work.</strong> Credits measure AI use. Each automation shows what it usually uses and exactly what its last run used. A run's cost depends on how much data it reads and how many drafts it writes, so the figure before a run is an estimate. If you run out, AI-written automations pause until the month renews or you add more at $10 per 1,000; automations that run as fixed programs carry on, and use none. As more of your automations become fixed programs, you can move to Lite and pay less: once Lite would have covered your use for three months in a row, the app tells you. Moving to a cheaper plan starts at your next renewal; moving up starts straight away. For the first months, top-ups are limited to $200 a month, or one month of your plan if that is more; the limit rises as renewals are paid. Prices are in US dollars and do not include sales tax where it applies. Founding prices are an opening offer, not a permanent guarantee: the cost of AI is outside our control, so prices can change, and if yours does we will tell you before it takes effect.</p>
+    <p class="fine"><strong>Your own AI key.</strong> Already have an Anthropic developer account? Choose any plan and add your key in the app: your AI use is then billed to you by Anthropic and uses no credits.</p>
+    <p class="fine"><strong>How credits work.</strong> Credits measure AI use. Each automation shows what it usually uses and exactly what its last run used. A run's cost depends on how much data it reads and how many drafts it writes, so the figure before a run is an estimate. If you run out, AI-written automations pause until the month renews or you add more at $10 per 1,000; automations that run as fixed programs carry on, and use none. As more of your automations become fixed programs, you can move to a cheaper plan and pay less: once a cheaper plan would have covered your use for three months in a row, the app tells you. Moving to a cheaper plan starts at your next renewal; moving up starts straight away. For the first months, top-ups are limited to $200 a month, or one month of your plan if that is more; the limit rises as renewals are paid. Prices are in US dollars and do not include sales tax where it applies. Founding prices are an opening offer, not a permanent guarantee: the cost of AI is outside our control, so prices can change, and if yours does we will tell you before it takes effect.</p>
   </div>
 </section>
 
