@@ -11,7 +11,7 @@ steadywork-app is the app's repository, next to this one. Some of this site is m
 | Path | What it is | Edit here? |
 |---|---|---|
 | `index.html`, `terms.html`, `privacy.html`, `accessibility.html` | Hand-made pages | Yes |
-| `hvac.html`, `paving.html`, `3pl-invoice-check.html`, `bookkeepers.html` | Hand-made trade pages: one kind of business each, same app behind them | Yes |
+| `hvac.html`, `paving.html`, `3pl-invoice-check.html`, `bookkeepers.html`, `systems-people.html` | Hand-made trade pages: one kind of business (or one job, for `systems-people.html`) each, same app behind them | Yes |
 | `home-services.html` | Retired: sends visitors to the home page | No need |
 | `tools/` | Hand-made free tools (calculators, generators) | Yes |
 | `guides/` | Guide pages, generated in steadywork-app | Never |
