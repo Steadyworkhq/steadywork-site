@@ -37,7 +37,7 @@
   </url>
   <url>
     <loc>https://steadyworkhq.com/guides/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -204,5 +204,25 @@
     <loc>https://steadyworkhq.com/systems-people.html</loc>
     <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://steadyworkhq.com/guides/email-an-excel-report-automatically.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://steadyworkhq.com/guides/send-reminder-emails-from-excel-by-due-date.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://steadyworkhq.com/guides/one-summary-email-instead-of-one-per-row.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://steadyworkhq.com/guides/too-many-small-requests-from-coworkers.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
   </url>
 </urlset>
