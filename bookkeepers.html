@@ -37,12 +37,18 @@
   footer{background:#0d1e2e;color:#7d92a5;font-size:.85rem;padding:26px 0;text-align:center}
   footer a{color:#9fb2c2}
   main ul{margin:0 0 14px 22px} main li{margin-bottom:6px}
-  .ask{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 8px}
-  .ask input{flex:1 1 220px;padding:12px 14px;border:1px solid var(--line);border-radius:8px;font-size:1rem;background:#fff}
-  .ask button{background:var(--orange);color:#fff;border:0;border-radius:8px;padding:12px 20px;font-weight:700;font-size:1rem;cursor:pointer}
-  .ask button:hover{background:var(--orange-dark)}
-  .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
-  .askmsg{font-weight:600} .askmsg.good{color:#2e7d4f} .askmsg.bad{color:#a33a1f}
+  main ol{margin:0 0 14px 22px}
+  .ask{margin:18px 0 0;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 14px 12px;box-shadow:0 10px 34px rgba(18,40,60,.07);scroll-margin-top:100px}
+  .asklabel{display:block;font-weight:700;font-size:1.05rem;color:var(--ink);padding:2px 6px 8px}
+  .ask textarea{display:block;width:100%;border:0;outline:0;resize:vertical;background:transparent;font:inherit;font-size:1rem;line-height:1.5;padding:4px 6px;color:var(--ink);min-height:4.6em}
+  .askrow{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:8px}
+  .chips{display:flex;gap:6px;flex-wrap:wrap}
+  .chip{font:inherit;font-size:.85rem;border:1px solid var(--line);background:#f6f8fa;color:var(--ink);border-radius:999px;padding:7px 12px;cursor:pointer}
+  .chip:hover{background:#eef2f5}
+  .go{font:inherit;font-size:.98rem;font-weight:700;background:var(--navy);color:#fff;border:0;border-radius:999px;padding:12px 22px;cursor:pointer;margin-left:auto}
+  .go:hover{background:#0b1b2a}
+  .micro{margin-top:14px;font-size:.88rem;color:var(--muted)}
+  .promise{border-left:4px solid var(--orange);padding:2px 0 2px 14px;font-weight:600;color:var(--navy);margin:22px 0}
 </style>
 </head>
 <body>
@@ -52,7 +58,7 @@
     <a class="logo" href="index.html">Steady<span>work</span></a>
     <div class="links">
       <a class="home" href="index.html">Home</a>
-      <a class="cta" href="#ask">Join the waitlist</a>
+      <a class="cta" href="#ask">Start here</a>
     </div>
   </div>
 </header>
@@ -83,30 +89,36 @@
   <h2>Bringing clients in</h2>
   <p>Invite a client by email, or share your own link. A business that signs up through it is asked whether you may help them. Nothing is shared until they say yes.</p>
 
-  <h2 id="ask-h">Join the waitlist</h2>
-  <p>Steadywork is opening to a small number of bookkeeping practices first. Tell us where to reach you.</p>
-  <form class="ask" id="ask" method="post" action="https://app.steadyworkhq.com/waitlist">
-    <input type="email" id="askmail" name="email" required placeholder="you@yourpractice.com" aria-label="Your email address" autocomplete="email">
-    <input type="text" name="business" placeholder="Your practice" aria-label="Your practice" autocomplete="organization">
-    <input type="hidden" name="note" value="Bookkeeper: interested in looking after clients' automations">
-    <input type="text" name="company_site" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
-    <button type="submit">Join the waitlist</button>
+  <h2>Start with month-end</h2>
+  <ul>
+    <li>Ask each client for the statements still missing, with a link to upload them.</li>
+    <li>Ask for other missing paperwork the same way.</li>
+    <li>Email each client's customers a month-end statement.</li>
+  </ul>
+  <p class="promise">You don't need to learn AI. Steadywork does the work and asks you before anything goes out.</p>
+
+  <h2 id="ask-h">Tell us what eats your week</h2>
+  <p>Steadywork starts with a short interview about your week, then shows what is worth handing over.</p>
+  <form class="ask" id="ask" method="get" action="https://app.steadyworkhq.com/audit">
+    <input type="hidden" name="from" value="bookkeepers">
+    <label for="week" class="asklabel">What eats your week?</label>
+    <textarea id="week" name="week" rows="3" maxlength="600" required placeholder="Chasing clients for missing statements every month-end"></textarea>
+    <div class="askrow">
+      <div class="chips" aria-label="Examples">
+        <button type="button" class="chip" data-t="Chasing clients for missing statements every month-end">Missing statements</button>
+        <button type="button" class="chip" data-t="Collecting documents and paperwork from clients who forget to send them">Client documents</button>
+        <button type="button" class="chip" data-t="Sending my clients' payment reminders and following up">Payment reminders</button>
+      </div>
+      <button class="go" type="submit">Start</button>
+    </div>
   </form>
-  <p class="askmsg" id="askmsg" role="status" aria-live="polite" hidden></p>
+  <p class="micro">Your interview starts from this. Please leave out private details. Coming soon: the next page asks for your email and we write once, when it opens · Founding price from $149 a month · No contract</p>
 </main>
 <script>
 (function(){
-  var f=document.getElementById('ask'),msg=document.getElementById('askmsg');
-  function say(ok,text){msg.hidden=false;msg.className='askmsg '+(ok?'good':'bad');msg.textContent=text;}
-  f.addEventListener('submit',function(e){
-    if(!window.fetch||!window.URLSearchParams)return;
-    e.preventDefault();
-    var btn=f.querySelector('button');btn.disabled=true;
-    fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new URLSearchParams(new FormData(f))})
-      .then(function(r){return r.json().then(function(j){return {ok:r.ok&&j.ok,m:j.message||''};});})
-      .then(function(x){say(x.ok,x.ok?'Thank you. We will be in touch.':x.m);btn.disabled=false;if(x.ok)f.reset();})
-      .catch(function(){say(false,'That did not go through. Please email alex@steadyworkhq.com instead.');btn.disabled=false;});
-  });
+  var box=document.getElementById('week'),chips=document.querySelectorAll('.chip'),links=document.querySelectorAll('a[href="#ask"]');
+  for(var i=0;i<chips.length;i++)chips[i].addEventListener('click',function(){box.value=this.getAttribute('data-t');box.focus();});
+  for(var j=0;j<links.length;j++)links[j].addEventListener('click',function(){setTimeout(function(){box.focus();},350);});
 })();
 </script>
 
