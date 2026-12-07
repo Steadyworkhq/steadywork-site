@@ -102,7 +102,7 @@
   </url>
   <url>
     <loc>https://steadyworkhq.com/bookkeepers.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -187,7 +187,17 @@
   </url>
   <url>
     <loc>https://steadyworkhq.com/3pl-invoice-check.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.5</priority>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://steadyworkhq.com/hvac.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://steadyworkhq.com/paving.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
   </url>
 </urlset>

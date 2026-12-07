@@ -10,7 +10,8 @@ steadywork-app is the app's repository, next to this one. Some of this site is m
 
 | Path | What it is | Edit here? |
 |---|---|---|
-| `index.html`, `bookkeepers.html`, `terms.html`, `privacy.html`, `accessibility.html` | Hand-made pages | Yes |
+| `index.html`, `terms.html`, `privacy.html`, `accessibility.html` | Hand-made pages | Yes |
+| `hvac.html`, `paving.html`, `3pl-invoice-check.html`, `bookkeepers.html` | Hand-made trade pages: one kind of business each, same app behind them | Yes |
 | `home-services.html` | Retired: sends visitors to the home page | No need |
 | `tools/` | Hand-made free tools (calculators, generators) | Yes |
 | `guides/` | Guide pages, generated in steadywork-app | Never |
@@ -49,6 +50,7 @@ steadywork-app is the app's repository, next to this one. Some of this site is m
 | Change a price, plan, credit amount, team size or top-up rule | steadywork-app `docs/checklists/change-a-price.md`. It lists every copy, here and in the guides. |
 | Change the Terms date | `termsVersion` in steadywork-app `src/config.js` is the home; the "Last updated" line in `terms.html` must match it. |
 | Change colours or the logo | `brand/README.md`. It lists every copy, here and in the guide generator. |
+| Add a trade page | Copy `hvac.html`; change the wording, the three example buttons and the hidden `from` value; add the name to `SOURCES` in steadywork-app `src/waitlist.js` and to `TRADE_PAGES` in its `tools/check_prices.js`; link it in the "Made for your trade" line of `index.html`; add a `<url>` entry in `sitemap.xml`. Promise only what a ready-made automation in steadywork-app `src/library.js` does. |
 | Add a hand-made page | Copy the head and footer of an existing top-level page; add a `<url>` entry in `sitemap.xml`; to link it in the footer, change the footer in every top-level page and in `shell()` in `guides.py`, then rerun `guides.py`. |
 | Change the app's address | steadywork-app `docs/checklists/change-app-address.md`. |
 | Publish | `DEPLOY.md` "Publishing a change". |
