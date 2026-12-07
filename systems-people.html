@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For the person who looks after the systems — Steadywork</title>
+<meta name="description" content="Coworkers keep asking you to automate small jobs, and you have no time for them. Each coworker describes the job in a short interview, and Steadywork builds it.">
+<link rel="canonical" href="https://steadyworkhq.com/systems-people.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Clear the queue of small automation requests">
+<meta property="og:description" content="For the one person who looks after a company's software. Coworkers describe their small jobs, Steadywork builds them, and a person approves before anything goes out.">
+<meta property="og:url" content="https://steadyworkhq.com/systems-people.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312283c'/%3E%3Cg transform='translate(32 33) scale(.7) translate(-32 -33)'%3E%3Cpath d='M27 14H37L49 46H15Z' fill='%23ffffff' stroke='%23ffffff' stroke-width='6' stroke-linejoin='round'/%3E%3Crect x='8' y='52' width='48' height='8' rx='4' fill='%23ffffff'/%3E%3Cpath d='M24 33l7.5 8L46.5 6' fill='none' stroke='%23e8641f' stroke-width='5.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+  :root{
+    --navy:#12283c; --navy2:#1b3a55; --orange:#e8641f; --orange-dark:#c9520f;
+    --paper:#fbfaf8; --ink:#22303c; --muted:#5b6b78; --line:#e3ddd4;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  header{background:var(--navy);color:#fff;padding:18px 0;position:sticky;top:0;z-index:10}
+  .nav{display:flex;justify-content:space-between;align-items:center;gap:18px}
+  .logo{font-size:1.35rem;font-weight:800;letter-spacing:-0.02em;color:#fff;text-decoration:none}
+  .logo span{color:var(--orange)}
+  .nav .links{display:flex;gap:22px;align-items:center}
+  .links a.home{color:#fff;text-decoration:none;font-size:.9rem;font-weight:600}
+  .links a.home:hover{text-decoration:underline}
+  .nav a.cta{background:var(--orange);color:#fff;text-decoration:none;padding:10px 20px;border-radius:6px;font-weight:700;font-size:.95rem}
+  .nav a.cta:hover{background:var(--orange-dark)}
+  main{max-width:720px;margin:0 auto;padding:56px 24px 72px}
+  h1{font-size:clamp(1.8rem,4.5vw,2.6rem);font-weight:800;color:var(--navy);letter-spacing:-0.02em;line-height:1.15}
+  .dated{color:var(--muted);font-size:.95rem;margin:10px 0 36px}
+  h2{font-size:1.25rem;font-weight:800;color:var(--navy);letter-spacing:-0.01em;margin:34px 0 10px}
+  main p{margin-bottom:14px}
+  main a{color:var(--orange-dark)}
+  footer{background:#0d1e2e;color:#7d92a5;font-size:.85rem;padding:26px 0;text-align:center}
+  footer a{color:#9fb2c2}
+  main ul{margin:0 0 14px 22px} main li{margin-bottom:6px}
+  main ol{margin:0 0 14px 22px}
+  .ask{margin:18px 0 0;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 14px 12px;box-shadow:0 10px 34px rgba(18,40,60,.07);scroll-margin-top:100px}
+  .asklabel{display:block;font-weight:700;font-size:1.05rem;color:var(--ink);padding:2px 6px 8px}
+  .ask textarea{display:block;width:100%;border:0;outline:0;resize:vertical;background:transparent;font:inherit;font-size:1rem;line-height:1.5;padding:4px 6px;color:var(--ink);min-height:4.6em}
+  .askrow{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:8px}
+  .chips{display:flex;gap:6px;flex-wrap:wrap}
+  .chip{font:inherit;font-size:.85rem;border:1px solid var(--line);background:#f6f8fa;color:var(--ink);border-radius:999px;padding:7px 12px;cursor:pointer}
+  .chip:hover{background:#eef2f5}
+  .go{font:inherit;font-size:.98rem;font-weight:700;background:var(--navy);color:#fff;border:0;border-radius:999px;padding:12px 22px;cursor:pointer;margin-left:auto}
+  .go:hover{background:#0b1b2a}
+  .micro{margin-top:14px;font-size:.88rem;color:var(--muted)}
+  .promise{border-left:4px solid var(--orange);padding:2px 0 2px 14px;font-weight:600;color:var(--navy);margin:22px 0}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html">Steady<span>work</span></a>
+    <div class="links">
+      <a class="home" href="index.html">Home</a>
+      <a class="cta" href="#ask">Start here</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <h1>Clear the queue of small "can you automate this?" requests</h1>
+  <p class="dated">For the one person at a company who looks after its software.</p>
+
+  <p>Your real work is a big project. Meanwhile your coworkers keep asking you to automate bits of their jobs: a report, a reminder email, a spreadsheet they rebuild every week. Every request is fair. None is worth the hours it would take you, so they wait.</p>
+  <p>Steadywork takes that queue off you. Each coworker describes their own job, and it is built for them.</p>
+
+  <h2>How it works</h2>
+  <ol>
+    <li>You invite each coworker by email.</li>
+    <li>Each one answers a short interview about their week, in their own words. You gather nothing.</li>
+    <li>Steadywork puts everyone's jobs in one ranked list, so you can see what is worth automating first.</li>
+    <li>The jobs worth doing are switched on. Each one prepares drafts, and a person approves them before anything goes out.</li>
+  </ol>
+  <p>You can read each coworker's interview and see their automations, so nothing runs out of your sight.</p>
+  <p class="promise">Your coworkers don't need to learn AI, and you don't need to build anything. Steadywork does the work and asks before anything goes out.</p>
+
+  <h2>The jobs it takes</h2>
+  <ul>
+    <li>A report someone rebuilds by hand every week, made from the file your system exports.</li>
+    <li>Reminder emails sent one by one: appointments, renewals, paperwork still missing.</li>
+    <li>Chasing overdue invoices by email.</li>
+    <li>Checking a supplier's invoice against the agreed rates.</li>
+  </ul>
+  <p>It works from the reports and files your software already exports, uploaded or emailed in. No new system to install.</p>
+
+  <h2>Questions you would ask</h2>
+  <p><strong>We already have Copilot or ChatGPT.</strong> Good tools, but someone still has to work out each job and build it, and that someone is you. Here the coworker describes the job and it is built.</p>
+  <p><strong>Where does our data go?</strong> The <a href="privacy.html">Privacy page</a> lists who handles it and why. Nothing is sent to your customers or suppliers until a person approves it.</p>
+  <p><strong>We are moving to a new system.</strong> Steadywork works from exported files, so it fills the gap now and carries on after the move.</p>
+  <p><strong>Does it have single sign-on or a security certificate?</strong> Not yet. If your company must have those to buy software, Steadywork is not for you today.</p>
+
+  <h2>What it costs</h2>
+  <p>Team is $149 a month for one person, or up to 3 people. Business is $300 a month for up to 10 people. One plan covers everyone on it. No contract.</p>
+
+  <h2 id="ask-h">Start with one request from your queue</h2>
+  <p>Steadywork starts with a short interview, then shows what is worth handing over.</p>
+  <form class="ask" id="ask" method="get" action="https://app.steadyworkhq.com/audit">
+    <input type="hidden" name="from" value="systems">
+    <label for="week" class="asklabel">What do coworkers keep asking you to automate?</label>
+    <textarea id="week" name="week" rows="3" maxlength="600" required placeholder="A weekly report a coworker rebuilds by hand from an export"></textarea>
+    <div class="askrow">
+      <div class="chips" aria-label="Examples">
+        <button type="button" class="chip" data-t="A weekly report a coworker rebuilds by hand from an export">A weekly report</button>
+        <button type="button" class="chip" data-t="Reminder emails a coworker writes and sends one by one">Reminder emails</button>
+        <button type="button" class="chip" data-t="A spreadsheet a coworker rebuilds every week from the same files">A rebuilt spreadsheet</button>
+      </div>
+      <button class="go" type="submit">Start</button>
+    </div>
+  </form>
+  <p class="micro">Your interview starts from this. Please leave out private details. Coming soon: the next page asks for your email and we write once, when it opens · Founding price from $149 a month · No contract</p>
+</main>
+<script>
+(function(){
+  var box=document.getElementById('week'),chips=document.querySelectorAll('.chip'),links=document.querySelectorAll('a[href="#ask"]');
+  for(var i=0;i<chips.length;i++)chips[i].addEventListener('click',function(){box.value=this.getAttribute('data-t');box.focus();});
+  for(var j=0;j<links.length;j++)links[j].addEventListener('click',function(){setTimeout(function(){box.focus();},350);});
+})();
+</script>
+
+<footer>
+  <div class="wrap">Steadywork · Your admin, on autopilot · Ogden, Utah · <a href="mailto:alex@steadyworkhq.com">alex@steadyworkhq.com</a> · <a href="guides/">Guides</a> · <a href="bookkeepers.html">For bookkeepers</a> · <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="accessibility.html">Accessibility</a></div>
+</footer>
+
+</body>
+</html>
